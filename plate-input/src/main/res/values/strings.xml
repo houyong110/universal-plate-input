@@ -1,0 +1,6 @@
+<resources>
+    <string name="plate_key_delete">删除</string>
+    <string name="plate_key_done">完成</string>
+    <string name="plate_key_switch_type">切换车牌类型：%1$s</string>
+    <string name="plate_keyboard_description">车牌号码键盘</string>
+</resources>
